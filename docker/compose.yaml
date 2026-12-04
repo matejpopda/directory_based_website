@@ -1,0 +1,11 @@
+services:
+  website-framework:
+    image: matejpopda/website-framework:latest
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: website-framework
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+
